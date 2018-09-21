@@ -1,0 +1,1 @@
+Welcome to the academic-hack wiki! in this repository you can find every day information about academic hacking
